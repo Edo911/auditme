@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="AuditMe — SEO, GEO and AEO audit platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0D1F2D"/>
+      <stop offset="1" stop-color="#0B2B21"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="0.6" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.75">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06">
+    <path d="M0 80H1280M0 160H1280M0 240H1280M160 0V320M320 0V320M480 0V320M640 0V320M800 0V320M960 0V320M1120 0V320"/>
+  </g>
+  <g fill="none" stroke="#34D399" stroke-opacity="0.35">
+    <circle cx="1060" cy="84" r="44"/>
+    <circle cx="1060" cy="84" r="74" stroke-opacity="0.18"/>
+    <circle cx="1150" cy="226" r="30" stroke="#38BDF8" stroke-opacity="0.4"/>
+  </g>
+  <g>
+    <rect x="72" y="66" width="54" height="54" rx="14" fill="url(#accent)"/>
+    <path d="M88 104l8-24 6 17 5-13 9 20" fill="none" stroke="#0B1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="70" y="196" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="84" font-weight="800" fill="#FFFFFF" letter-spacing="-1">AuditMe</text>
+  <rect x="74" y="218" width="210" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="600" fill="#C7D2E0">SEO · GEO · AEO — be found, quoted, and chosen.</text>
+  <text x="72" y="302" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#7C8DA6">Instant audits · AI-citation intelligence · Search Intelligence feed · REST &amp; MCP APIs</text>
+  <text x="1208" y="292" text-anchor="end" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#34D399">auditme.dev</text>
+</svg>
