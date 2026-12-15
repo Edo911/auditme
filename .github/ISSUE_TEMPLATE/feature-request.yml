@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to the AuditMe product or this showcase
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Product feature requests are read by the AuditMe team. For this showcase repository, suggestions about documentation, quick-starts, or discoverability are equally welcome.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What you would like to see, in as much detail as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds you use today, if any.

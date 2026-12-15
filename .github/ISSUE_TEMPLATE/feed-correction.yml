@@ -1,0 +1,31 @@
+name: Search Intelligence correction
+description: Report an attribution, source-link, or official/unofficial labelling error in the Search Intelligence feed
+title: "[Feed correction]: "
+labels: [feed-correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every Search Intelligence entry must link its original official source, and community signals must stay labelled unofficial. Please provide both URLs so the correction can be verified.
+  - type: input
+    id: entry
+    attributes:
+      label: AuditMe entry URL
+      placeholder: "https://www.auditme.dev/search-updates/..."
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: Original official source URL
+      description: The platform's own announcement, documentation, changelog, or status page.
+      placeholder: "https://developers.google.com/..."
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is incorrect?
+      description: "Wrong source link, missing attribution, unofficial content presented as official, wrong impact/type label, stale date, etc."
+    validations:
+      required: true

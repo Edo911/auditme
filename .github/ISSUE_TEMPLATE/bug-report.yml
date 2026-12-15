@@ -1,0 +1,32 @@
+name: Bug report (showcase/live links)
+description: Report an incorrect link, stale fact, or broken instruction in this showcase or on auditme.dev
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This repository is the public showcase for AuditMe — please describe exactly what is wrong and where (file/anchor in this repo, or URL on auditme.dev).
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Include the URL or file path and the section name.
+      placeholder: "For example: the RSS endpoint in README's feeds table returns 404 as of today."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: "What should the link/fact say or do instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How you verified it
+      description: Commands run, HTTP status codes, or screenshots.
+      placeholder: "curl -sI https://... → 404"
+    validations:
+      required: true

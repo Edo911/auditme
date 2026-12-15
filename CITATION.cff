@@ -3,22 +3,27 @@ message: "If you use or reference AuditMe in your work, please cite it using the
 title: "AuditMe — AI-Powered SEO, GEO & AEO Audit Platform"
 abstract: >-
   AuditMe is an AI-powered SEO, GEO and AEO audit platform: instant
-  technical audits, AI-citation intelligence, shareable score badges,
-  REST and MCP APIs for agents, and a verified Search Intelligence feed
-  of official search and AI platform changes.
+  technical audits (159 checks across 16 categories), AI-citation
+  intelligence, shareable score badges, REST and MCP APIs for agents,
+  and a verified Search Intelligence feed of official search and AI
+  platform changes, each linked to its original official source.
 authors:
   - family-names: "Tymchenko"
     given-names: "Eduard"
     affiliation: "AuditMe"
-version: 0.1.0
+version: 0.1.2
 date-released: 2026-12-15
 url: "https://www.auditme.dev"
 repository-code: "https://github.com/Edo911/auditme"
 keywords:
-  - seo
-  - geo
   - aeo
-  - ai-search
-  - technical-seo
-  - mcp
   - ai-agents
+  - ai-search
+  - geo
+  - llms-txt
+  - mcp
+  - rest-api
+  - search-intelligence
+  - seo
+  - structured-data
+  - technical-seo

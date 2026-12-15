@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help Center
+    url: https://www.auditme.dev/help
+    about: Fastest way to reach the AuditMe team about the live product
+  - name: FAQ
+    url: https://www.auditme.dev/faq
+    about: Common questions about audits, API, pricing, and privacy
+  - name: Security policy
+    url: https://github.com/Edo911/auditme/blob/main/SECURITY.md
+    about: How to report a vulnerability privately (do not open a public issue)

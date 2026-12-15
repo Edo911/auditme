@@ -1,0 +1,48 @@
+name: Link check
+
+# Keeps every outbound link in the showcase honest: the README is the
+# front door to the live service, so a moved endpoint should fail CI
+# here before it 404s for a visitor.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.md"
+      - ".github/**/*.yml"
+      - ".github/workflows/link-check.yml"
+  pull_request:
+    paths:
+      - "**.md"
+      - ".github/**/*.yml"
+      - ".github/workflows/link-check.yml"
+  schedule:
+    # Weekly sweep (Mondays 06:00 UTC) catches live-service changes.
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          args: >-
+            --verbose
+            --no-progress
+            --exclude-mail
+            --exclude 'api/v1/audit'
+            --exclude 'twitter\.com/intent'
+            --exclude 'linkedin\.com/sharing'
+            README.md CONTRIBUTING.md SECURITY.md LICENSE.md
+            .github/PULL_REQUEST_TEMPLATE.md
+            .github/ISSUE_TEMPLATE/bug-report.yml
+            .github/ISSUE_TEMPLATE/feed-correction.yml
+            .github/ISSUE_TEMPLATE/feature-request.yml
+            .github/ISSUE_TEMPLATE/config.yml
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
