@@ -89,7 +89,7 @@ flowchart LR
 
 ### In the browser
 
-Run a free audit at [auditme.dev](https://www.auditme.dev) — one free full audit per day, no account needed. Prefer a guided tour? Open the [sample report route](https://www.auditme.dev/free-seo-tools) and pick a tool.
+Run a free audit at [auditme.dev](https://www.auditme.dev) — one free full audit per day, no account needed. Or start from the [86 free tools](https://www.auditme.dev/free-seo-tools) and pick the exact job you need done.
 
 ### REST API — one `curl`, no key required
 
@@ -140,6 +140,8 @@ Machine-readable formats for humans, agents, and newsroom tooling — every entr
 | Topic hubs | https://www.auditme.dev/search-updates/topics/seo |
 | Platform guides | https://www.auditme.dev/search-updates/platforms |
 | Site map for agents | https://www.auditme.dev/llms.txt |
+
+**Subscribe in one click:** [Add to Feedly](https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fwww.auditme.dev%2Fsearch-updates%2Frss.xml) · [Add to Inoreader](https://www.inoreader.com/feed/https%3A%2F%2Fwww.auditme.dev%2Fsearch-updates%2Frss.xml) · or import [`auditme-feeds.opml`](auditme-feeds.opml) (Search Intelligence RSS + Atom and the AuditMe Blog feed) into any reader — Feedly, Inoreader, NewsBlur, The Old Reader, NetNewsWire, FreshRSS, Miniflux all accept OPML.
 
 ## For AI agents
 

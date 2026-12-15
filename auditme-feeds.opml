@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AuditMe Search Intelligence — verified search &amp; AI platform updates</title>
+    <ownerName>AuditMe</ownerName>
+    <ownerEmail>support@auditme.dev</ownerEmail>
+  </head>
+  <body>
+    <outline text="AuditMe Search Intelligence" title="AuditMe Search Intelligence" type="rss" xmlUrl="https://www.auditme.dev/search-updates/rss.xml" htmlUrl="https://www.auditme.dev/search-updates"/>
+    <outline text="AuditMe Search Intelligence (Atom)" title="AuditMe Search Intelligence (Atom)" type="rss" xmlUrl="https://www.auditme.dev/search-updates/atom.xml" htmlUrl="https://www.auditme.dev/search-updates"/>
+    <outline text="AuditMe Blog" title="AuditMe Blog" type="rss" xmlUrl="https://www.auditme.dev/feed.xml" htmlUrl="https://www.auditme.dev/blog"/>
+  </body>
+</opml>
