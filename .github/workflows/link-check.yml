@@ -34,7 +34,7 @@ jobs:
           args: >-
             --verbose
             --no-progress
-            --exclude-mail
+            --include-mail=false
             --exclude 'api/v1/audit'
             --exclude 'twitter\.com/intent'
             --exclude 'linkedin\.com/sharing'
