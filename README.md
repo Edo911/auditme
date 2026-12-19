@@ -221,3 +221,5 @@ English, Deutsch, Español, and Português — for example [auditme.dev/de](http
 ## License
 
 Proprietary. The content of this showcase repository is © 2026 AuditMe, all rights reserved. The AuditMe service is governed by the [Terms of Service](https://www.auditme.dev/terms). See [`LICENSE.md`](LICENSE.md) for details.
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/edo911-auditme-8emdqu?v=0d186c26e6472bd4abd7bfc88735d2fe)](https://m8ven.ai/mcp/edo911-auditme-8emdqu?s=readme)
